@@ -18,7 +18,7 @@ import com.expensetracker.service.ExpenseService;
 
 @RestController
 @RequestMapping("/api/expenses")
-@CrossOrigin(origins="http://localhost:5173")
+@CrossOrigin(origins = "https://expensetracker-frontend-red.vercel.app")
 public class ExpenseController {
 
     private final ExpenseService expenseService;    
